@@ -1,0 +1,6 @@
+{
+  "name": "SmartEdge",
+  "description": "Panel lateral inteligente estilo Smart Panel con accesos rápidos, herramientas flotantes, apps ancladas y personalización del borde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

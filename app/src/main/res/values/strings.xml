@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SmartEdge</string>
+    <string name="service_notification_channel">Servicio de Panel Flotante</string>
+    <string name="service_notification_title">SmartEdge activo en el borde</string>
+    <string name="service_notification_text">Desliza desde el borde para abrir tu panel rápido.</string>
+    <string name="service_action_stop">Desactivar</string>
+</resources>
